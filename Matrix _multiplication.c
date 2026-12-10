@@ -9,9 +9,9 @@ int main()
 int a[50][50], b[50][50],c[50][50];
 int m,n,p,q;
 printf("Enter the order of the matrix A: \n");
-scanf("%d%d\n", &m,&n);
+scanf("%d%d", &m,&n);
 printf("Enter the order of matrix B: \n");
-scanf("%d%d\n", &p,&q);
+scanf("%d%d", &p,&q);
 if(n!=p) {
 printf("Matrix multiplication not possible\n");
 }
