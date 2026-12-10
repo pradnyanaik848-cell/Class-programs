@@ -27,6 +27,7 @@ print_matrix(b,p,q); /*Function call: prints the elements of B*/
 printf("Matrix multiplication\n");
 compute_matrix(a,b,c,m,n,q);
 printf("Resultant Matrix\n");
+print_matrix(c,m,q); /*Function call: prints C */
 }
 return 0;
 }
